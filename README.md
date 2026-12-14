@@ -1,5 +1,6 @@
+<!--
 <h2 align="left">Hi 👋! My name is Georgina Kamar....</h2>
-
+-->
 ###
 
 <h2 align="left">AI Researcher | Software Engineer |Aspiring to ReShape Ethical AI | Skilled in Python, Data Science, and System Automation | Driven by Purpose, Precision, and Human-Centered Design</h2>
