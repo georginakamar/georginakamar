@@ -1,6 +1,8 @@
 <div align="center">
   <h1>Hi, I'm Georgina Kamar</h1>
-  <h3>Data Analyst | Turning raw data into decisions that matter</h3>
+  <h3>Data Scientist | Data Analyst | Artificial Intelligence Engineer </h3>
+  <h3>MSc Artificial Intelligence and Adaptive Systems | BSc Information Technology Engineering</h3>
+  <h3>Turning raw data into decisions that matter</h3>
 
   <p>
     <a href="mailto:YourEmailHere">
@@ -16,10 +18,10 @@
 
   <p>
     <img src="https://img.shields.io/badge/MSc-Artificial%20Intelligence-6A5ACD?style=for-the-badge" alt="MSc Artificial Intelligence"/>
-    <img src="https://img.shields.io/badge/BCS-Business%20Analysis-007ACC?style=for-the-badge" alt="BCS Information Technology Engineering"/>
-    <img src="https://img.shields.io/badge/BCS%20Accredited-Data%20Analysis%20Diploma-007ACC?style=for-the-badge" alt="Data Analysis Diploma"/>
+    <img src="https://img.shields.io/badge/BSc-Information%20Technology%20Engineering-007ACC?style=for-the-badge" alt="BSc Information Technology Engineering"/>
+    <img src="https://img.shields.io/badge/BCS%20Accredited-Data%20Analysis%20Diploma-6A5ACD?style=for-the-badge" alt="Data Analysis Diploma"/>
     <img src="https://img.shields.io/badge/Certification-CompTIA%20Data%2B-007ACC?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Data+"/>
-    <img src="https://img.shields.io/badge/Certification-BCS%20Business%20Analysis%20Foundation-007ACC?style=for-the-badge" alt="BCS Business Analysis Foundation"/>
+    <img src="https://img.shields.io/badge/Certification-BCS%20Business%20Analysis%20Foundation-6A5ACD?style=for-the-badge" alt="BCS Business Analysis Foundation"/>
     </p>
 
 </div>
@@ -29,8 +31,8 @@
 </div>
 
 ### About Me
-
-I am a Data Analyst with a BCS-accredited diploma, trained in the full data pipeline from raw extraction and cleaning through to statistical insight, machine learning, and stakeholder-ready visualisations.  
+I am a Data Analyst with a BCS-accredited diploma, beside an MSc in Artificial Intelligence and Adaptive Systems obtained from the University of Sussex and a BSc in Information Technology Engineering obtained  from Damascus University.
+My background combines data analytics, machine learning, artificial intelligence research, software development, and business analysis. Trained in the full data pipeline from raw extraction and cleaning through to statistical insight, machine learning, and stakeholder-ready visualisations.  
 I care about doing analysis that is honest, reproducible, and actually useful.
 
 Currently open to full-time Data Analyst roles.
@@ -39,6 +41,12 @@ Currently open to full-time Data Analyst roles.
 - Comfortable across SQL, Python, Power BI, and Tableau
 - Committed to ethical and transparent data practice
 - Focused on EDA, hypothesis testing, and clear dashboard design
+- Machine learning frameworks, alongside research into Spiking Neural Networks (SNNs)
+- Agent-based systems.
+- Data science, adaptive AI, ethical artificial intelligence, and real-world problem-solving.
+
+
+
 
 ### Preferred Roles
 
@@ -46,6 +54,16 @@ Currently open to full-time Data Analyst roles.
 - Business Intelligence Analyst
 - Junior to Mid-level positions
 - Remote or hybrid preferred
+
+### My professional interests include:
+
+- Data Science and Advanced Analytics
+- Artificial Intelligence and Machine Learning
+- Spiking Neural Networks and Adaptive Systems
+- Data Visualisation and Business Intelligence
+- Generative AI and Retrieval-Augmented Generation (RAG)
+- Data Governance and Responsible AI
+- Research and Intelligent System Development
 
 ### Tech Stack
 
@@ -69,6 +87,20 @@ Currently open to full-time Data Analyst roles.
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Education
+
+#### 🎓 MSc Artificial Intelligence and Adaptive Systems (Merit)
+University of Sussex | Brighton, UK | 2026
+
+#### 🎓 BSc Information Technology Engineering
+Damascus University | Syria | 2022
+### Certifications
+- CompTIA Data+ | CompTIA | 2026
+- BCS Foundation Certificate in Business Analysis | BCS, The Chartered Institute for IT | 2026
+- Two-Year Certificate of Appreciation | British Heart Foundation
+- Thank You Certificate for Customer Service Excellence | British Heart Foundation
+- Honourable Mention | Damascus Collegiate Programming Contest
 
 ### Skills at a Glance
 
