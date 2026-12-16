@@ -15,9 +15,16 @@
   </p>
 
   <p>
+    <img src="https://img.shields.io/badge/MSc-Artificial%20Intelligence-6A5ACD?style=for-the-badge" alt="MSc Artificial Intelligence"/>
+    <img src="https://img.shields.io/badge/BCS-Business%20Analysis-007ACC?style=for-the-badge" alt="BCS Information Technology Engineering"/>
     <img src="https://img.shields.io/badge/BCS%20Accredited-Data%20Analysis%20Diploma-007ACC?style=for-the-badge" alt="Data Analysis Diploma"/>
     <img src="https://img.shields.io/badge/Certification-CompTIA%20Data%2B-007ACC?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Data+"/>
     <img src="https://img.shields.io/badge/Certification-BCS%20Business%20Analysis%20Foundation-007ACC?style=for-the-badge" alt="BCS Business Analysis Foundation"/>
+    </p>
+
+</div>
+
+
   </p>
 </div>
 
