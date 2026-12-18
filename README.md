@@ -172,15 +172,30 @@ Damascus University | Syria | 2022
 
 I am actively looking for full-time Data Analyst opportunities.  
 Feel free to reach out via email or LinkedIn.
-<!--
-<h2 align="left">Hi 👋! My name is Georgina Kamar....</h2>
--->
+
+
+#### Let's Connect!
+I am interested in opportunities and collaborations across Data Science, Data Analytics, Artificial Intelligence, Machine Learning, and AI Research.
+
+I enjoy connecting with professionals, researchers, and organisations working on innovative, ethical, and data-driven solutions.
+
+<p align="center">
+<a href="mailto:georginakamar@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via Email"/>
+</a>
+<a href="https://www.linkedin.com/in/georgina-kamar-7267301b9/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+</p>
+
+<div align="center">
+
+Thank you for visiting my GitHub profile!
+
+</div> 
+
 ###
-<!--
-<h2 align="left">AI Researcher | Software Engineer |Aspiring to ReShape Ethical AI | Skilled in Python, Data Science, and System Automation | Driven by Purpose, Precision, and Human-Centered Design</h2>
--->
-###
-<!--
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
   <img width="12" />
@@ -204,7 +219,7 @@ Feel free to reach out via email or LinkedIn.
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" height="40" alt="illustrator logo"  />
 </div>
--->
+
 ###
 <!--
 <img align="right" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGZtbTU5aXp2bnM5YXd0NDFkeG80MzUxMGdwbWxramdnc210a3RzYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/n6mEMqAuYOQ8l8qcEE/giphy.gif"  />
